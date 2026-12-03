@@ -413,6 +413,7 @@ export const SCHEDULE: Day[] = [
       { time: '14:30', game: 'Magic', format: 'Premodern' },
       { time: '17:00', game: 'Dragon Ball' },
       { time: '18:00', game: 'Magic', format: 'Modern' },
+      { time: '18:15', game: 'Cyberpunk' },
       { time: '18:30', game: 'Naruto' },
       { time: '18:30', game: 'One Piece', format: 'Extra Regulation' },
     ],

@@ -1,0 +1,53 @@
+---
+import SectionHeading from './section-heading.astro';
+---
+
+<section id="community" class="relative scroll-mt-24 py-20">
+  <div class="mx-auto mb-20 h-px max-w-7xl bg-gradient-to-r from-transparent via-mana-400/35 to-transparent"></div>
+
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="grid gap-14 lg:grid-cols-2 lg:items-center">
+
+      <!-- Text side -->
+      <div data-reveal="left" class="flex flex-col gap-6">
+        <SectionHeading
+          eyebrow="Stay connected"
+          eyebrowKey="whatsapp.eyebrow"
+          title="Join your"
+          titleKey="whatsapp.title"
+          accent="TCG community."
+          accentDe="TCG-Community bei."
+        />
+        <p class="max-w-md text-lg leading-relaxed text-neutral-400" data-i18n="whatsapp.p1">
+          All tournament info, dates and updates for each game live in the respective WhatsApp group description — no need to call or write us directly.
+        </p>
+        <p class="max-w-md text-base leading-relaxed text-neutral-500" data-i18n="whatsapp.p2">
+          Scan the QR code for your game and join the group. Everything you need to know is in there.
+        </p>
+        <div class="flex items-center gap-3 rounded-2xl border border-mana-400/20 bg-mana-400/[0.06] px-5 py-4 text-sm text-neutral-300">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0 text-mana-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.565 4.14 1.546 5.877L0 24l6.302-1.526A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.027-1.382l-.36-.214-3.733.904.95-3.628-.235-.373A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+          </svg>
+          <span data-i18n="whatsapp.badge">All TCG groups are free to join — no approval needed.</span>
+        </div>
+      </div>
+
+      <!-- QR image side -->
+      <div data-reveal="right" class="flex justify-center lg:justify-end">
+        <div class="relative w-full max-w-sm lg:max-w-md">
+          <div class="absolute inset-0 rounded-3xl bg-mana-400/10 blur-2xl"></div>
+          <img
+            src="/whatsapp-groups.webp"
+            alt="WhatsApp QR codes for all Mana Games TCG community groups"
+            data-i18n-attr-alt="whatsapp.imgAlt"
+            class="relative w-full rounded-3xl border border-mana-400/20 shadow-[0_0_60px_rgba(46,224,131,0.08)]"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

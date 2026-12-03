@@ -37,18 +37,27 @@ import { SITE } from '../lib/config';
 
       <div class="panel corners p-6">
         <h2 class="eyebrow text-[10px] font-semibold text-mana-300">Vertreten durch</h2>
-        <p class="mt-4 text-neutral-300">Enver Temiz</p>
+        <p class="mt-4 text-neutral-300">Maki Koyama</p>
       </div>
 
       <div class="panel corners p-6 sm:col-span-2">
         <h2 class="eyebrow text-[10px] font-semibold text-mana-300">Kontakt</h2>
-        <a
-          href={`mailto:${SITE.email}`}
-          class="mt-4 inline-flex items-center gap-2.5 text-neutral-300 transition-colors hover:text-mana-200"
-        >
-          <Icon name="tabler:mail" size={18} class="text-mana-400" />
-          {SITE.email}
-        </a>
+        <div class="mt-4 flex flex-col gap-3">
+          <a
+            href={`mailto:${SITE.email}`}
+            class="inline-flex items-center gap-2.5 text-neutral-300 transition-colors hover:text-mana-200"
+          >
+            <Icon name="tabler:mail" size={18} class="text-mana-400" />
+            {SITE.email}
+          </a>
+          <a
+            href="tel:+49015905664262"
+            class="inline-flex items-center gap-2.5 text-neutral-300 transition-colors hover:text-mana-200"
+          >
+            <Icon name="tabler:phone" size={18} class="text-mana-400" />
+            015905664262
+          </a>
+        </div>
       </div>
     </div>
 

@@ -129,6 +129,17 @@ export const UI: Record<Lang, Record<string, string>> = {
     'schedule.todayAt': 'today at',
     'schedule.tomorrowAt': 'tomorrow at',
     'schedule.pointLabel': 'Check this out!',
+    'schedule.commanderBadge': 'Every day',
+    'schedule.commanderLabel': 'Magic: Commander',
+
+    // WhatsApp section
+    'whatsapp.eyebrow': 'Stay connected',
+    'whatsapp.title': 'Join your',
+    'whatsapp.accent': 'TCG community.',
+    'whatsapp.p1': 'All tournament info, dates and updates for each game live in the respective WhatsApp group description — no need to call or write us directly.',
+    'whatsapp.p2': 'Scan the QR code for your game and join the group. Everything you need to know is in there.',
+    'whatsapp.badge': 'All TCG groups are free to join — no approval needed.',
+    'whatsapp.imgAlt': 'WhatsApp QR codes for all Mana Games TCG community groups',
 
     // Mascot speech bubbles
     'bubble.hero': "Hi! I'm Mana-chan!<br>Welcome to Mana Games!",
@@ -274,6 +285,17 @@ export const UI: Record<Lang, Record<string, string>> = {
     'schedule.todayAt': 'heute um',
     'schedule.tomorrowAt': 'morgen um',
     'schedule.pointLabel': 'Schau hier vorbei!',
+    'schedule.commanderBadge': 'Jeden Tag',
+    'schedule.commanderLabel': 'Magic: Commander',
+
+    // WhatsApp section
+    'whatsapp.eyebrow': 'Bleib dabei',
+    'whatsapp.title': 'Tritt deiner',
+    'whatsapp.accent': 'TCG-Community bei.',
+    'whatsapp.p1': 'Alle Turnierinfos, Termine und Updates zu den einzelnen Spielen stehen in der jeweiligen WhatsApp-Gruppenbeschreibung — kein Anruf und keine Direktnachricht nötig.',
+    'whatsapp.p2': 'Scanne den QR-Code für dein Spiel und tritt der Gruppe bei. Alles Wichtige findest du dort.',
+    'whatsapp.badge': 'Alle TCG-Gruppen sind offen — keine Genehmigung erforderlich.',
+    'whatsapp.imgAlt': 'WhatsApp-QR-Codes für alle Mana Games TCG-Community-Gruppen',
 
     // Mascot speech bubbles
     'bubble.hero': 'Hi! Ich bin Mana-chan!<br>Willkommen bei Mana Games!',

@@ -60,6 +60,19 @@ const totalEvents = SCHEDULE.reduce((sum, day) => sum + day.slots.length, 0);
       </p>
     </div>
 
+    <!-- Commander daily highlight -->
+    <div data-reveal class="mt-10 flex items-center gap-4 rounded-2xl border border-amber-400/30 bg-amber-400/[0.07] px-5 py-4">
+      <span class="shrink-0 grid h-9 w-9 place-items-center rounded-xl border border-amber-400/30 text-amber-400">
+        <Icon name="tabler:crown" size={18} />
+      </span>
+      <div class="min-w-0">
+        <p class="flex flex-wrap items-center gap-2">
+          <span class="font-display font-semibold text-neutral-100" data-i18n="schedule.commanderLabel">Magic: Commander</span>
+          <span class="rounded-full bg-amber-400/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-300" data-i18n="schedule.commanderBadge">Every day</span>
+        </p>
+      </div>
+    </div>
+
     <!-- Tabs -->
     <div data-reveal class="relative mt-8">
       <div data-reveal="right" class="mascot-point-desktop absolute -top-24 right-0 z-10 hidden lg:block">

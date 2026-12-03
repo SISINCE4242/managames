@@ -5,6 +5,7 @@ import AboutSection from '../components/about-section.astro';
 import AssortmentSection from '../components/assortment-section.astro';
 import ScheduleSection from '../components/schedule-section.astro';
 import VisitSection from '../components/visit-section.astro';
+import WhatsappSection from '../components/whatsapp-section.astro';
 import { CLOSED, GAMES, OPENING_HOURS, SITE } from '../lib/config';
 
 const dayMap = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -44,6 +45,7 @@ const jsonLd = {
   <AboutSection />
   <AssortmentSection />
   <ScheduleSection />
+  <WhatsappSection />
   <VisitSection />
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
